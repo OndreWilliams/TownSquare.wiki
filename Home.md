@@ -1,7 +1,7 @@
 # Welcome to the TownSquare wiki!
 
-# FEATURE LIST
-## Basic---------------------------
+## FEATURE LIST
+### Basic---------------------------
 * User login
 * Ask Questions
 * Answer Questions
@@ -9,7 +9,7 @@
 * Upvote / Downvote Answer
 
 
-##Bonus--------------------------
+### Bonus--------------------------
 * Question Categories
 * Comment on Questions / Answers
 * Polymorphic Up/Down Votes: Questions, Answers, Comments
