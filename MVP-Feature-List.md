@@ -1,16 +1,6 @@
 ## Townsquare, a stackoverflow clone, is a website where users can post questions about local events, places, activates and engage in light discussion.
 
-1. Production README
-Brief explanation of what the app is and does.
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Discussion of two features that show off the team's technical abilities
-Discussion of both challenges faced and the way the team solved them
-Code snippets to highlight the best code
-
-2. Account Creation:
+1. Account Creation:
 ***
 
  * Guest/demo login
@@ -20,27 +10,27 @@ Code snippets to highlight the best code
  * Logged in users are directed to the main page which will display a list of recent questions.
  * Logged out users are directed to a page displaying the log in screen.
 
-3. Hosting on Heroku
+2. Hosting on Heroku
 ***
 
-4. Posting Questions
+3. Posting Questions
 ***
 
 * Logged in users can post questions.
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
-5. Posting Answers
+4. Posting Answers
 ***
 
 * Logged in users can post answers on questions.
 * Logged in users can edit and delete their own answers.
 * All users can view answers on quetsions.
-6. Searching for Questions
+5. Searching for Questions
 ***
 
 * Logged in users can search for questions using the search bar.
 
-8. Bonus Features
+6. Bonus Features
 ***
 
 * Add Question Categories / Tags
