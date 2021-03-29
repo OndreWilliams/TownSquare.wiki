@@ -9,7 +9,7 @@ Link to Wiki docs
 Discussion of two features that show off the team's technical abilities
 Discussion of both challenges faced and the way the team solved them
 Code snippets to highlight the best code
-2. * New account creation
+*New account creation
        *Guest/demo login
        *Users can sign up, log in, and log out.
        *Users can use a demo log in to try the site.
