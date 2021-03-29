@@ -24,7 +24,9 @@ Code snippets to highlight the best code
 ***
 
 4. Posting Questions
-Logged in users can post questions.
+***
+
+* Logged in users can post questions.
 Logged in users can edit and delete their own questions.
 All users can view a sampling of the most recent questions.
 5. Posting Answers
