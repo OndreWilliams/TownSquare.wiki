@@ -1,4 +1,4 @@
-## Townsquare, a stackoverflow clone, is a website where users can post questions about local events, places, activates and engage in light discussion.
+## Townsquare, a StackOverflow clone, is a web app where users can post questions about local events, restaurants, activities and engage in light discussion.
 
 1. Account Creation:
 ***
