@@ -21,6 +21,8 @@ Code snippets to highlight the best code
  * Logged out users are directed to a page displaying the log in screen.
 
 3. Hosting on Heroku
+***
+
 4. Posting Questions
 Logged in users can post questions.
 Logged in users can edit and delete their own questions.
