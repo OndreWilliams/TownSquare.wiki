@@ -38,7 +38,6 @@
 * Add Question Categories / Tags
 * Comment on Questions / Answers
 * Polymorphic Up/Down Votes: Questions, Answers, Comments
-* Code Snippets in Answers
 * Theme / Colors / Icons specific to different regions
 * Adding images / Other media to posts
 * Post Event Button Event posting / organizing / gathering signups
