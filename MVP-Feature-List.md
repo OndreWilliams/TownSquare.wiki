@@ -10,13 +10,14 @@ Discussion of two features that show off the team's technical abilities
 Discussion of both challenges faced and the way the team solved them
 Code snippets to highlight the best code
 
-2.New account creation
-   *Guest/demo login
+* New account creation
+* * Guest/demo login
    *Users can sign up, log in, and log out.
    *Users can use a demo log in to try the site.
    *Users can't use certain features without logging in (like posting questions and posting answers).
    *Logged in users are directed to the main page which will display a list of recent questions.
    *Logged out users are directed to a page displaying the log in screen.
+
 3. Hosting on Heroku
 4. Posting Questions
 Logged in users can post questions.
