@@ -19,7 +19,7 @@
 * Logged in users can post questions.
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions.
-**4. Posting Answers**
+****4. Posting Answers****
 ***
 
 * Logged in users can post answers on questions.
