@@ -27,16 +27,22 @@ Code snippets to highlight the best code
 ***
 
 * Logged in users can post questions.
-Logged in users can edit and delete their own questions.
-All users can view a sampling of the most recent questions.
+* Logged in users can edit and delete their own questions.
+* All users can view a sampling of the most recent questions.
 5. Posting Answers
-Logged in users can post answers on questions.
-Logged in users can edit and delete their own answers.
-All users can view answers on quetsions.
+***
+
+* Logged in users can post answers on questions.
+* Logged in users can edit and delete their own answers.
+* All users can view answers on quetsions.
 6. Searching for Questions
-Logged in users can search for questions using the search bar.
+***
+
+* Logged in users can search for questions using the search bar.
 
 8. Bonus Features
+***
+
 * Add Question Categories / Tags
 * Comment on Questions / Answers
 * Polymorphic Up/Down Votes: Questions, Answers, Comments
