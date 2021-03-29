@@ -1,4 +1,3 @@
-# MVP Feature List
 ## Townsquare, a stackoverflow clone, is a website where users can post questions about local events, places, activates and engage in light discussion.
 
 1. Production README
