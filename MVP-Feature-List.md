@@ -32,13 +32,13 @@ Logged in users can search for questions using the search bar.
 Logged in users can add fauxtags to their fauxtweets.
 All users can click on fauxtags to view a list of recent fauxtweets that contain that fauxtag.
 8. Bonus Features
--Add Question Categories / Tags
--Comment on Questions / Answers
--Polymorphic Up/Down Votes: Questions, Answers, Comments
--Code Snippets in Answers
--Theme / Colors / Icons specific to different regions
--Adding images / Other media to posts
--Post Event Button Event posting / organizing / gathering signups
--Basic user profile with img that ties to users posts
--Promotion sidebar (up and coming / currently active topics etc.)
--Closing topics - User X has privileges to "mark as answered" etc
+* Add Question Categories / Tags
+* Comment on Questions / Answers
+* Polymorphic Up/Down Votes: Questions, Answers, Comments
+* Code Snippets in Answers
+* Theme / Colors / Icons specific to different regions
+* Adding images / Other media to posts
+* Post Event Button Event posting / organizing / gathering signups
+* Basic user profile with img that ties to users posts
+* Promotion sidebar (up and coming / currently active topics etc.)
+* Closing topics - User X has privileges to "mark as answered" etc
