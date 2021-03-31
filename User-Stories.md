@@ -62,7 +62,7 @@
     * I can view the content of the question, as well as the associated answers and upvotes and downvotes.
       * So that I can read and interact with the thoughts and questions of my community, and add my own thoughts to a thread.
 
-## Searching
+### Searching
 
 * As a logged in user, I want to be able to search for questions by typing on the clearly defined search field on the navigation bar.
 
