@@ -8,6 +8,13 @@
 | created_at  | datetime  | not null             |
 | updated_at  | datetime  | not null             |
 
+## cities
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| name        | string    | not null, unique     |
+
 
 ## questions
 
@@ -16,9 +23,11 @@
 | id          | integer   | not null, serial, pk |
 | content     | string    | not null             |
 | userId      | integer   | not null, fk         |
+| cityId      | integer   | not null, fk         |
 | created_at  | datetime  | not null             |
 | updated_at  | datetime  | not null             |
 *  userId references users table
+*  cityId references users table
 
 ## comments
 
