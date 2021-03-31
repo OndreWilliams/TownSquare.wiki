@@ -27,11 +27,11 @@
 | id          | integer   | not null, serial, pk |
 | content     | string    | not null             |
 | userId      | integer   | not null, fk         |
-| commentId   | integer   | not null, fk         |
+| questionsId | integer   | not null, fk         |
 | created_at  | datetime  | not null             |
 | updated_at  | datetime  | not null             |
-*  userId references users table
-* commentId references comments table
+* userId references users table
+* questionId references questions table
 
 ## votes
 
