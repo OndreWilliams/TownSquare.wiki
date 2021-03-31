@@ -71,7 +71,7 @@
 ### Deleting Questions
    * As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that the question appears.
      * When I'm on the `/`, `/question/:id`, or `/users/:id/questions` pages:
-      * I can click "Delete" to permanently delete a question have posted.
+      * I can click "Delete" to permanently delete a question I have posted.
         * So that when I realize I shouldn't have publicly asked something, I can easily remove it.
 
 ### Searching
