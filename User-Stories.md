@@ -64,7 +64,9 @@
 
 ### Searching
 
-* As a logged in user, I want to be able to search for questions by typing on the clearly defined search field on the navigation bar.
+* As a logged in user, I want to be able to search for questions.
+    * I am able to clearly see where I must input the information necessary for the search.
+      * When I enter the question I want to see, if it already exists in the database, I will be redirected to `/question/:id` if there is a match.
 
 ### Bonus Features
 
