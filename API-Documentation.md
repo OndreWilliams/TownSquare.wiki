@@ -1,4 +1,3 @@
 # API Routes
 
-## The TownSquare API is organized around REST. Our API has predictable resource-oriented URLs, accepts form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.
-
+## This web app uses these API routes to create an application that feels dynamic and efficient for the user for whatever action they would like to do.
