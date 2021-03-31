@@ -68,11 +68,18 @@
       * I can click "Edit" to make permanent changes to the questions I have posted.
         * So that I can fix any errors or mistakes I made in my questions.
 
+### Deleting Questions
+   * As a logged in user, I want to be able to delete my questions by clicking a Delete button associated with the question anywhere that the question appears.
+     * When I'm on the `/`, `/question/:id`, or `/users/:id/questions` pages:
+      * I can click "Delete" to permanently delete a question have posted.
+        * So that when I realize I shouldn't have publicly asked something, I can easily remove it.
+
 ### Searching
 
 * As a logged in user, I want to be able to search for questions.
     * I am able to clearly see where I must input the information necessary for the search.
       * When I enter the question I want to see, if it already exists in the database, I will be redirected to `/question/:id` if there is a match.
+
 ## Answers
 
 ### Posting New Answers
@@ -107,7 +114,7 @@
    * As a logged in user, I want to be able to delete my answers by clicking a Delete button associated with the answer anywhere that the answer appears.
      * When I'm on the `/`, `/answer/:id`, or `/users/:id/answers` pages:
       * I can click "Delete" to permanently delete an answer I have posted.
-        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+        * So that when I realize I shouldn't have publicly answered something, I can easily remove it.
 
 ### Upvoting/Downvoting Answers
    * As a logged in user, I want to be able to upvote or downvote an answer, depending on if I agree with it or not.
