@@ -118,5 +118,5 @@
 
 ### Upvoting/Downvoting Answers
    * As a logged in user, I want to be able to upvote or downvote an answer, depending on if I agree with it or not.
-    * I will see a tally on each answer, showing the number of upvotes or downvotes a specific answer has.
+     * I will see a tally on each answer, showing the number of upvotes or downvotes a specific answer has.
       * I can gauge the popularity or level of acceptance that people in the commmunity feel about someone's answer, which is helpful if I want to go to a restaurant or activity based on popularity.
