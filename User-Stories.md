@@ -59,7 +59,7 @@
 
 * As a logged in user, I want to be able to view specific questions and their associated answers and upvotes and downvotes.
   * When I'm on the `/question/:id` page:
-    * I can view the content of the question, as well as the associated answers and upvotes and downvotes.
+    * I can view the content of the question.
       * So that I can read and interact with the thoughts and questions of my community, and add my own thoughts to a thread.
 
 ### Searching
@@ -67,12 +67,31 @@
 * As a logged in user, I want to be able to search for questions.
     * I am able to clearly see where I must input the information necessary for the search.
       * When I enter the question I want to see, if it already exists in the database, I will be redirected to `/question/:id` if there is a match.
+## Answers
 
-### Bonus Features
+### Posting New Answers
 
-* As a logged in user, I want to be able to add other images/media to my answers or questions
-* As a logged in user, I want to be able to add comments to other people's questions/answers
-  * I will be allowed to be more interactive and my voice can be better heard
-* When I click on the region buttons, I want to have a customized user experience based on whatever region I have chosen
-  * The theme/color/overall feel of the app should change accordingly for an improved touch
-  
+* As a logged in user, I want to be able to post new questions.
+  * When I'm on the `/new-answer` page:
+    * I can write and submit a new answer.
+      * So that I can respond to whatever question I feel like answering for the TownSquare community.
+ 
+
+### Viewing Most Recent Answers 
+
+* As a logged in user, I want to be able to view a selection of the most recent answers on a question.
+  * When I'm on the `/` page:
+    * I can view the most recently posted answers on a question thread.
+      * So that I can read and interact with the thoughts of the community.
+    * I can see the answers according to their published date with the latest ones being shown first
+      * I would have a more robust experience in this format.
+
+* As a logged in user, I want to be able to view specific answers with their associated questions 
+  * When I'm on the `/question/:id` page:
+    * I can view the content of the answer in accordance with that specific question.
+      * So that I can read and interact with the thoughts and questions of my community, and add my own thoughts to a thread.
+
+### Upvoting/Downvoting Answers
+   * As a logged in user, I want to be able to upvote or downvote an answer, depending on if I agree with it or not.
+    * I will see a tally on each answer, showing the number of upvotes or downvotes a specific answer has.
+      * I can gauge the popularity or level of acceptance that people in the commmunity feel about someone's answer, which is helpful if I want to go to a restaurant or activity based on popularity.
