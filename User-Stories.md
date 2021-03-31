@@ -91,6 +91,10 @@
     * I can view the content of the answer in accordance with that specific question.
       * So that I can read and interact with the thoughts and questions of my community, and add my own thoughts to a thread.
 
+### Updating Answers
+   * As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that the answer appears.
+     
+
 ### Upvoting/Downvoting Answers
    * As a logged in user, I want to be able to upvote or downvote an answer, depending on if I agree with it or not.
     * I will see a tally on each answer, showing the number of upvotes or downvotes a specific answer has.
