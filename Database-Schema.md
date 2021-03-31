@@ -1,0 +1,47 @@
+## users
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| username    | string    | not null, unique     |
+| email       | string    | not null, unique     |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not null             |
+
+
+## questions
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| content     | string    | not null             |
+| userId      | integer   | not null, fk         |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not null             |
+*  userId references users table
+
+## comments
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| content     | string    | not null             |
+| userId      | integer   | not null, fk         |
+| commentId   | integer   | not null, fk         |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not null             |
+*  userId references users table
+* commentId references comments table
+
+## votes
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| vote        | integer   | not null             |
+| userId      | integer   | not null, fk         |
+| questionId  | integer   | not null, fk         |
+| commentId   | integer   | not null, fk         |
+* userId references users table
+* questionId references questions table
+* commentId references comments table
