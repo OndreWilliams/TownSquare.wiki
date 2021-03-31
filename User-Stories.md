@@ -38,31 +38,31 @@
     * I can log out of my account and be redirected to a page displaying the homepage to login once again.
       * So that I can easily log out to keep my information secure.
 
-## Discussions
+## Questions
 
-### Create Questions and Answers
+### Posting New Questions
 
 * As a logged in user, I want to be able to post new questions.
   * When I'm on the `/new-question` page:
     * I can write and submit a new question.
       * So that I can ask whatever my heart pleases to the TownSquare community.
-  * When I'm on the `/new-answer` page:
-    * I can write and submit a new answer.
-      * So that I can answer a question that another member has asked.
+ 
 
-### Viewing Questions and Answers
+### Viewing Most Recent Questions 
 
-* As a logged in, I want to be able to view a selection of the most recent questions and answers.
+* As a logged in, I want to be able to view a selection of the most recent questions.
   * When I'm on the `/` page:
-    * I can view the most recently posted questions and answers associated with them.
+    * I can view the most recently posted questions.
       * So that I can read and interact with the thoughts of the community.
+    * I can see the questions according to their published date with the latest ones being shown first
+      * I would have a more robust experience in this format.
 
 * As a logged in user, I want to be able to view specific questions and their associated answers and upvotes and downvotes.
   * When I'm on the `/question/:id` page:
     * I can view the content of the question, as well as the associated answers and upvotes and downvotes.
       * So that I can read and interact with the thoughts and questions of my community, and add my own thoughts to a thread.
 
-### Searching
+## Searching
 
 * As a logged in user, I want to be able to search for questions by typing on the clearly defined search field on the navigation bar.
 
