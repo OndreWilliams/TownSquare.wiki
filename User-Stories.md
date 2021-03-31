@@ -62,6 +62,12 @@
     * I can view the content of the question.
       * So that I can read and interact with the thoughts and questions of my community, and add my own thoughts to a thread.
 
+### Updating Questions
+   * As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the question anywhere that the question appears.
+    * When I'm on the '/', '/question/:id', or /users/:id/questions pages:
+      * I can click "Edit" to make permanent changes to the questions I have posted.
+        * So that I can fix any errors or mistakes I made in my questions.
+
 ### Searching
 
 * As a logged in user, I want to be able to search for questions.
@@ -93,7 +99,9 @@
 
 ### Updating Answers
    * As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that the answer appears.
-     
+    * When I'm on the '/', '/answer/:id', or /users/:id/answers pages:
+      * I can click "Edit" to make permanent changes to the answers I have posted.
+        * So that I can fix any errors or mistakes I made in my answers.
 
 ### Upvoting/Downvoting Answers
    * As a logged in user, I want to be able to upvote or downvote an answer, depending on if I agree with it or not.
