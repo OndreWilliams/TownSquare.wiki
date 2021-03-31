@@ -103,6 +103,12 @@
       * I can click "Edit" to make permanent changes to the answers I have posted.
         * So that I can fix any errors or mistakes I made in my answers.
 
+### Deleting Answers
+   * As a logged in user, I want to be able to delete my answers by clicking a Delete button associated with the answer anywhere that the answer appears.
+     * When I'm on the `/`, `/answer/:id`, or `/users/:id/answers` pages:
+      * I can click "Delete" to permanently delete an answer I have posted.
+        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
 ### Upvoting/Downvoting Answers
    * As a logged in user, I want to be able to upvote or downvote an answer, depending on if I agree with it or not.
     * I will see a tally on each answer, showing the number of upvotes or downvotes a specific answer has.
