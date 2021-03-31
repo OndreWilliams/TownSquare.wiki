@@ -99,7 +99,7 @@
 
 ### Updating Answers
    * As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the answer anywhere that the answer appears.
-    * When I'm on the '/', '/answer/:id', or /users/:id/answers pages:
+     * When I'm on the `/`, `/answer/:id`, or `/users/:id/answers` pages:
       * I can click "Edit" to make permanent changes to the answers I have posted.
         * So that I can fix any errors or mistakes I made in my answers.
 
