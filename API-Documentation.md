@@ -19,3 +19,11 @@
    * A logged in user may upvote or downvote an answer with visible confirmation (through a tally) without causing a refresh/redirect.
      * `POST /api/answer/:id/vote`
      * `DELETE /api/answer/:id/vote`
+
+***
+## API PATHS
+### Questions
+  * `DELETE /api/question/:id`
+### Answers
+  * `POST /api/answer/:id/vote`
+  * `DELETE /api/answer/:id/vote`
