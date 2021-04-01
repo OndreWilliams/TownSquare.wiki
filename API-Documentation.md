@@ -10,3 +10,9 @@
    * A logged in user may delete one of their own questions by removing it from the list of visible questions without doing a hard refresh.
      * This would be done asynchronously.
        * `DELETE /api/question/:id`
+
+***
+## Answers
+   * A logged in user may delete one of their own answers to a question by removing it from the list of visible responses without doing a hard refresh.
+     * This would be done asynchronously.
+       * `DELETE /api/answer/:id`
