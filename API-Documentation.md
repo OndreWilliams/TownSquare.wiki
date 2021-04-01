@@ -16,3 +16,6 @@
    * A logged in user may delete one of their own answers to a question by removing it from the list of visible responses without doing a hard refresh.
      * This would be done asynchronously.
        * `DELETE /api/answer/:id`
+   * A logged in user may upvote or downvote an answer with visible confirmation (through a tally) without causing a refresh/redirect.
+     * `POST /api/answer/:id/vote`
+     * `DELETE /api/answer/:id/vote`
