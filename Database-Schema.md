@@ -1,3 +1,5 @@
+![dbSchema](https://user-images.githubusercontent.com/76452664/113361190-3c8ba580-9300-11eb-8c2b-ae3a7dca0775.PNG)
+
 ## users
 
 | column name | data type |        details       |
@@ -49,8 +51,6 @@
 | id          | integer   | not null, serial, pk |
 | vote        | integer   | not null             |
 | userId      | integer   | not null, fk         |
-| questionId  | integer   | not null, fk         |
 | commentId   | integer   | not null, fk         |
 * userId references users table
-* questionId references questions table
 * commentId references comments table
