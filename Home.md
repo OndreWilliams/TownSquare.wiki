@@ -6,5 +6,5 @@ TownSquare, a StackOverflow clone, is a question and answer application that all
 ## [Feature List](https://github.com/OndreWilliams/TownSquare/wiki/MVP-Feature-List)
 
 ***
-### List of features needed for the minimum viable product, MVP
+#### List of features needed for the minimum viable product, MVP
 
