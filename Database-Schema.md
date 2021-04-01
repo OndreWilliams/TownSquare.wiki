@@ -1,4 +1,4 @@
-![dbSchema](https://user-images.githubusercontent.com/76452664/113361526-16b2d080-9301-11eb-9506-65f7f991afc8.PNG)
+![dbSchema](https://user-images.githubusercontent.com/76452664/113361788-92148200-9301-11eb-8240-3b254f2d25e7.PNG)
 
 ## users
 
@@ -17,7 +17,8 @@
 | ----------- | --------- | -------------------- |
 | id          | integer   | not null, serial, pk |
 | name        | string    | not null, unique     |
-
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not null             |
 
 ## questions
 
@@ -53,5 +54,7 @@
 | vote        | integer   | not null             |
 | userId      | integer   | not null, fk         |
 | commentId   | integer   | not null, fk         |
+| created_at  | datetime  | not null             |
+| updated_at  | datetime  | not null             |
 * userId references users table
 * commentId references comments table
