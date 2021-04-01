@@ -2,7 +2,7 @@
 
 ***
 
-## This web app uses these API routes to create an application that feels dynamic and efficient for the user to hit a direct refresh to visibly see changes made through certain interactions
+## This web app uses these API routes to create an application that feels dynamic and efficient for the user to not hit a direct refresh to visibly see changes made through certain interactions
 
 
 ***
