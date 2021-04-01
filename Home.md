@@ -1,4 +1,4 @@
 # Welcome to the TownSquare wiki!
 #### This example will be based off of [StackOverflow](https://stackoverflow.com/)
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+TownSquare, a StackOverflow clone, is a question and answer application that allows users to publicly share ideas and questions about restaurants, activities, and just about anything else happening in their town!
