@@ -12,3 +12,17 @@ TownSquare, a StackOverflow clone, is a question and answer application that all
 
 ***
 #### List of user stories for each feature
+
+## [Database Schema](https://github.com/OndreWilliams/TownSquare/wiki/Database-Schema)
+
+***
+#### Schema of the PostgresQL database
+
+## [API Documentation](https://github.com/OndreWilliams/TownSquare/wiki/API-Documentation)
+
+***
+#### API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
+
+
+
+
