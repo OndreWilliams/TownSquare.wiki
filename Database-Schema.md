@@ -1,4 +1,4 @@
-![dbSchema](https://user-images.githubusercontent.com/76452664/113361190-3c8ba580-9300-11eb-8c2b-ae3a7dca0775.PNG)
+![dbSchema](https://user-images.githubusercontent.com/76452664/113361526-16b2d080-9301-11eb-9506-65f7f991afc8.PNG)
 
 ## users
 
@@ -7,6 +7,7 @@
 | id          | integer   | not null, serial, pk |
 | username    | string    | not null, unique     |
 | email       | string    | not null, unique     |
+| hPassword   | string    | not null, unique     |
 | created_at  | datetime  | not null             |
 | updated_at  | datetime  | not null             |
 
