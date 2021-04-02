@@ -1,5 +1,5 @@
 # Welcome to the TownSquare wiki!
-#### This appwill be based off of [StackOverflow](https://stackoverflow.com/)
+#### This app will be based off of [StackOverflow](https://stackoverflow.com/)
 
 TownSquare, a StackOverflow clone, is a question and answer application that allows users to publicly share ideas and questions about restaurants, activities, and just about anything else happening in their town!
 
