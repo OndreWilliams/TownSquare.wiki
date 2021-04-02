@@ -8,8 +8,8 @@
 | username    | string    | not null, unique     |
 | email       | string    | not null, unique     |
 | hPassword   | string    | not null, unique     |
-| created_at  | datetime  | not null             |
-| updated_at  | datetime  | not null             |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
 
 ## cities
 
@@ -17,8 +17,8 @@
 | ----------- | --------- | -------------------- |
 | id          | integer   | not null, serial, pk |
 | name        | string    | not null, unique     |
-| created_at  | datetime  | not null             |
-| updated_at  | datetime  | not null             |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
 
 ## questions
 
@@ -28,10 +28,10 @@
 | content     | string    | not null             |
 | userId      | integer   | not null, fk         |
 | cityId      | integer   | not null, fk         |
-| created_at  | datetime  | not null             |
-| updated_at  | datetime  | not null             |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
 *  userId references users table
-*  cityId references users table
+*  cityId references city table
 
 ## comments
 
@@ -41,8 +41,8 @@
 | content     | string    | not null             |
 | userId      | integer   | not null, fk         |
 | questionsId | integer   | not null, fk         |
-| created_at  | datetime  | not null             |
-| updated_at  | datetime  | not null             |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
 * userId references users table
 * questionId references questions table
 
@@ -54,7 +54,7 @@
 | vote        | integer   | not null             |
 | userId      | integer   | not null, fk         |
 | commentId   | integer   | not null, fk         |
-| created_at  | datetime  | not null             |
-| updated_at  | datetime  | not null             |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
 * userId references users table
 * commentId references comments table
