@@ -16,7 +16,7 @@
 ## cities/:cityId - 
 * get - displays questions for city with id
 
-## question 
+## question -
 * post - adds a new question within city
 * put - edits a question belonging to current user
 * delete - deletes question belonging to current user
