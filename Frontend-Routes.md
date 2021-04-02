@@ -2,31 +2,31 @@
 
 ***
 
-## /signUp - 
+## `/signUp` - 
 * get - displays signup page
 * post - submits signup form
 
-## /logIn - 
+## `/logIn` - 
 * get - displays login page
 * post - submits login form
 
-## /home(protected) - 
+## `/home`(protected) - 
 * get - displays cities
 
-## /cities/:cityId - 
+## `/cities/:cityId` - 
 * get - displays questions for city with id
 
-## /question -
+## `/question` -
 * post - adds a new question within city
 * put - edits a question belonging to current user
 * delete - deletes question belonging to current user
 
-## /comment - 
+## `/comment` - 
 * post - adds a comment to a question
 * put - edits a comment belonging to current user
 * delete - deletes comment belonging to current user
 
-## /vote - 
+## `/vote` - 
 * post - adds a vote to a comment
 * put(?) - edits a vote belonging to current user
 * delete - deletes vote belonging to current user
