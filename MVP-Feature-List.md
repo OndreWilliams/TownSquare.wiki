@@ -44,3 +44,13 @@
 * Basic user profile with an image that ties to users posts
 * Promotion sidebar (up and coming / currently active topics etc.)
 * Closing topics - User X has privileges to "mark as answered" etc
+
+**7. Sprint To Do's**
+***
+* Filter buttons
+
+* Sidebar content styling
+
+* Responsiveness (questions overflowing on narrow screen)
+
+* Consistent shadows
